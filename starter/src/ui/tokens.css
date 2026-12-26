@@ -1,0 +1,19 @@
+/* Every colour, font, size and radius goes through these. Change them here to restyle a copy. */
+:root {
+  --bg: #ffffff;
+  --text: #16181d;
+  --muted: #5b6070;
+  --accent: #1d4ed8;
+  --accent-text: #ffffff;
+  --error: #b00020;
+  --line: color-mix(in srgb, var(--text) 12%, transparent);
+  --field-line: color-mix(in srgb, var(--text) 48%, var(--bg));
+  --font: system-ui, sans-serif;
+  --space: 1rem;
+  --space-lg: 2rem;
+  --radius: 0.5rem;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #16181d; --text: #f2f3f5; --muted: #a7acb9; --accent: #93b4ff; --accent-text: #10131a; --error: #ff9aa8; }
+}

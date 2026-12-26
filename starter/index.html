@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>%APP_NAME%</title>
+    <meta name="color-scheme" content="light dark" />
+    <link rel="stylesheet" href="/src/ui/tokens.css" />
+    <link rel="stylesheet" href="/src/ui/style.css" />
+  </head>
+  <body>
+    <main class="loading">
+      <h1>%APP_NAME%</h1>
+      <p>Turn a title into a URL-safe slug.</p>
+      <form id="form" novalidate>
+        <label for="input">Title</label>
+        <input id="input" name="input" autocomplete="off" aria-describedby="error" />
+        <p id="error" role="alert"></p>
+        <div class="actions">
+          <button type="submit">Make slug</button>
+          <button type="reset">Reset</button>
+        </div>
+      </form>
+      <p>Result: <output id="result" for="input"></output></p>
+    </main>
+    <script type="module" src="/src/ui/main.ts"></script>
+  </body>
+</html>
