@@ -2,6 +2,8 @@
 
 A small, tested web starter you copy: Vite, TypeScript and Playwright. Each copy is independent, with no hosted service, shared parent folder, private registry or special credentials.
 
+Use it when you want a new web project to start out type-checked and tested, and to stay yours.
+
 [Quick start](#quick-start) • [Pick your path](#pick-your-path) • [What you get](#what-you-get) • [Known limits](#known-limits) • [Taking an update](#taking-an-update)
 
 <p align="center">
@@ -31,7 +33,7 @@ npx playwright install chromium
 npm run verify
 ```
 
-`verify` runs the type check, unit tests, production build and a browser smoke test of the built output (desktop and phone), stopping at the first failure.
+All steps passing means the copy is good. `verify` runs the type check, unit tests, production build and a browser smoke test of the built output (desktop and phone), stopping at the first failure.
 
 **3. Start the development server.**
 
@@ -103,3 +105,7 @@ git -C bit-kit diff <copied-commit> HEAD -- starter
 ```
 
 Apply the parts you want by hand, run `npm ci` and `npm run verify`, and record the new commit. For dependency security fixes, update your project directly; do not wait for the starter.
+
+## License
+
+[MIT](LICENSE). Each copy carries its own [license file](starter/LICENSE).
